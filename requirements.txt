@@ -1,0 +1,7 @@
+chromadb
+ddgs
+environs
+httpx
+ollama>=0.6.0
+requests
+beautifulsoup4

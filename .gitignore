@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# ChromaDB база данных
+chroma_db/
+
+# Результаты evals
+eval_results.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Telegram сессии
+*.session
+
+# IDE
+.idea/
+.vscode/
+
+# Логи
+*.log
